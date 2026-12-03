@@ -8,7 +8,7 @@ on:
       - 'Dockerfile'
 
 env:
-  HEAD_BRANCH: improve
+  HEAD_BRANCH: k8s
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository_owner }}/exam-task-mentee
 
